@@ -16,7 +16,7 @@ Contact: ian@donaldsonresearch.com
 
 INSERT TOC HERE
 
-Description  
+**Description**  
 This file describes the contents of the  
   
 http://irefindex.org/download/irefindex/data/archive/release_15.0/psi_mitab/MITAB2.6/  
@@ -201,25 +201,26 @@ Each line in this file represents a single source database record that supports 
 an interaction between two proteins (binary interaction) or
 the membership of a protein in some complex (complex membership) or
 an interaction that involves only one protein type (multimer or self-interaction).
-Column number: 1 (uidA)
-Column type:	String
-Description:	Unique identifier for interactor A.
-Example:	
-uniprotkb:P23367
+  
+**Column number: 1 (uidA)**
+Column type:	String  
+Description:	Unique identifier for interactor A.  
+Example:	uniprotkb:P23367  
+  
 Notes
+  
+This column contains an identifier, taken from a major database, for a protein representing the interactor A. A UniProt or a RefSeq accession is provided (in that order of preference) wherever possible. See column 3 for a list of prefixes that may be employed in this column in addition to the following:  
 
-This column contains an identifier, taken from a major database, for a protein representing the interactor A. A UniProt or a RefSeq accession is provided (in that order of preference) wherever possible. See column 3 for a list of prefixes that may be employed in this column in addition to the following:
-
-complex
-If interactor A is being used to represent a complex, then the rogid for the complex will be listed here, such as the following:
-complex:xBr9cTXgzPLNxsaKiYyHcoEm/DM
-Understanding the iRefIndex MITAB format for an explanation.
-
-In rare cases, a rogid may appear here if a protein interactor has a sequence but no known, valid database:accession pair.
-
-Interactions that belong to the same canonical group (roughly this means that they map to the same set of Entrez GeneIDs - see above) will not necessarily have the same identifiers in columns 1 and 2. If you want to ensure that interactions that belong to the same canonical group are mapped to the same identifiers, you should use the canonical identifiers for the proteins and their mappings protein database accessions and Entrez GeneIDs in the Mappings file - see above.
-
-Column number: 2 (uidB)
+complex  
+If interactor A is being used to represent a complex, then the rogid for the complex will be listed here, such as the following:  
+complex:xBr9cTXgzPLNxsaKiYyHcoEm/DM  
+Understanding the iRefIndex MITAB format for an explanation.  
+  
+In rare cases, a rogid may appear here if a protein interactor has a sequence but no known, valid database:accession pair.  
+  
+Interactions that belong to the same canonical group (roughly this means that they map to the same set of Entrez GeneIDs - see above) will not necessarily have the same identifiers in columns 1 and 2. If you want to ensure that interactions that belong to the same canonical group are mapped to the same identifiers, you should use the canonical identifiers for the proteins and their mappings protein database accessions and Entrez GeneIDs in the Mappings file - see above.  
+  
+**Column number: 2 (uidB)**
 Column type:	String
 Description:	Unique identifier interactor B.
 Example:	
