@@ -1,0 +1,99 @@
+__NOTOC__
+
+iRefIndex provides an index of protein interactions available in a number of primary interaction databases including BIND, BioGRID, CORUM, DIP, HPRD, InnateDB, IntAct, MatrixDB, MINT, MPact, MPIDB and MPPI. 
+
+{|class="wikitable" style="text-align:left; clear: left" border="0" cellpadding="10"
+
+<!--Download row row-->
+|-
+
+
+<!--Download image-->
+|<imagemap>
+Image:Document-save-80x80.png
+default [[README_MITAB2.6_for_iRefIndex]]
+desc none
+</imagemap>
+
+<!--Download link and text-->
+| style="vertical-align: top" |
+=== [[README_MITAB2.6_for_iRefIndex|Download]] ===
+Download version 15.0 of the iRefIndex in PSI-MITAB tab-delimited format.
+
+
+<!--More about iRefIndex row-->
+|-
+
+<!-- iRefIndex logo -->
+|<imagemap>
+Image:iRefIndex_logo.png|80x80px
+default [[ iRefIndex more ]]
+desc none
+</imagemap>
+
+<!-- iRefIndex more link and text -->
+| style="vertical-align: top" |
+
+=== [[ iRefIndex more | More about iRefIndex ]] ===
+
+More ways to access iRefIndex, documentation, release notes, citations and references, technical details, mailing list, contact and license.
+
+
+
+<!--More about Donaldson Research row-->
+|-
+
+<!-- donaldson research logo -->
+|<imagemap>
+Image:donaldson_research_logo.png|80x80px
+default [[ Donaldson Research ]]
+desc none
+</imagemap>
+
+<!-- iRefIndex more link and text -->
+| style="vertical-align: top" |
+=== [[ Donaldson Research | More about Donaldson Research ]] ===
+
+Support for updates to and use of iRefIndex can be provided by Donaldson Research. 
+
+|}
+
+
+
+
+----
+
+== Contact  ==
+
+If you have comments, questions or would like to be added to a list receiving news of updates, please write to me at: 
+
+Ian Donaldson [mailto:ian@donaldsonresearch.com email me]
+
+----
+
+[[Category:iRefIndex]]
+
+
+
+<!--
+
+
+
+|<html>
+<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+<input type="hidden" name="cmd" value="_s-xclick">
+<input type="hidden" name="hosted_button_id" value="EE635XFGX4E8L">
+<input type="image" src="https://www.paypalobjects.com/en_US/NO/i/btn/btn_donateCC_LG.gif" border="0" name="submit" alt="PayPal - The safer, easier way to pay online!">
+<img alt="" border="0" src="https://www.paypalobjects.com/en_US/i/scr/pixel.gif" width="1" height="1">
+</form>
+</html>
+
+| style="vertical-align: top" |
+
+
+=== [[ Donations | Donations welcome ]] ===
+
+About iRefIndex costs and donating.
+
+
+-->
