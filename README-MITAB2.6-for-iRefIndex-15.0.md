@@ -7,25 +7,25 @@
 `Contact: ian@donaldsonresearch.com`  
 
 ## Contents  
-1 Description
-2 Directory contents
-3 Changes from last version
-4 Known Issues
-4.1 Interactions involving small molecules are missing
-4.2 IMEX identifiers
-4.3 PSI-MITAB2.7
-5 Understanding the iRefIndex MITAB format
-5.1 What each line represents
-5.2 Representation of interactions
-5.2.1 Binary interaction data
-5.2.2 Complexes (a.k.a. n-ary data)
-5.2.3 Intramolecular interactions and multimers
-5.3 Keys for grouping together redundant interactors and interactions
-5.4 Provenance data
-6 License
-7 Citation
-8 Disclaimer
-9 Description of PSI-MITAB2.6 file
+1 Description  
+2 Directory contents  
+3 Changes from last version  
+4 Known Issues  
+  Interactions involving small molecules are missing  
+  IMEX identifiers  
+  PSI-MITAB2.7  
+5 Understanding the iRefIndex MITAB format  
+5.1 What each line represents  
+5.2 Representation of interactions  
+5.2.1 Binary interaction data  
+5.2.2 Complexes (a.k.a. n-ary data)  
+5.2.3 Intramolecular interactions and multimers  
+5.3 Keys for grouping together redundant interactors and interactions  
+5.4 Provenance data  
+6 License  
+7 Citation  
+8 Disclaimer  
+9 Description of PSI-MITAB2.6 file  
 9.1 Column number: 1 (uidA)
 9.2 Column number: 2 (uidB)
 9.3 Column number: 3 (altA)
