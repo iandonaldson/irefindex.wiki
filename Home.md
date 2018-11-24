@@ -3,7 +3,7 @@ iRefIndex provides an index of protein interactions available in a number of pri
 ***
 
 
-[Download](README MITAB2.6 for iRefIndex 15.0)  
+[[Download | README MITAB2.6 for iRefIndex 15.0]]  
 Download version 15.0 of the iRefIndex in PSI-MITAB tab-delimited format.
 
 	
