@@ -3,18 +3,18 @@ iRefIndex provides an index of protein interactions available in a number of pri
 ***
 
 
-Download
+Download  
 Download version 15.0 of the iRefIndex in PSI-MITAB tab-delimited format.
 
 	
-More about iRefIndex
+More about iRefIndex  
 More ways to access iRefIndex, documentation, release notes, citations and references, technical details, mailing list, contact and license.
 
 
-More about Donaldson Research
+More about Donaldson Research  
 Support for updates to and use of iRefIndex can be provided by Donaldson Research.
 
-Contact
+Contact  
 If you have comments, questions or would like to be added to a list receiving news of updates, please write to me at:
 
 Ian Donaldson email me
