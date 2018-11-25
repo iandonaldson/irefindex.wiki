@@ -336,7 +336,7 @@ Notes
 
 See notes for column 3. (Columns 34 and 44 are related to this column.)
 
-Column number: 5 (aliasA)
+### Column number: 5 (aliasA)
 Column type:	Pipe-delimited set of strings
 Description:	Aliases for interactor A
 Example:	
@@ -360,8 +360,9 @@ Column 49 repeated here for convenience.
 other db:accession pairs
 Other db:accession pairs may be added (after icrogid) that all belong to the same canonical group. These are purely meant to facilitate look-up by PSICQUIC and other services - these sequences are related (but not identical) with interactor A sequence.
 NA
-NA may be listed here if aliases are not available
-Column number: 6 (aliasB)
+NA may be listed here if aliases are not available  
+
+### Column number: 6 (aliasB)
 Column type:	Pipe-delimited set of strings
 Description:	Aliases for interactor B
 Example:	
@@ -370,7 +371,7 @@ Notes
 
 See notes for column 5. (Columns 47 and 50 are related to this column.)
 
-Column number: 7 (Method)
+### Column number: 7 (Method)
 Column type:	String
 Description:	Interaction detection method
 Example:	
@@ -394,8 +395,9 @@ NA or -1 may appear in place of a recognised shortLabel.
 For example:
 
 MI:0000(-1)
-MI:0000(NA)
-Column number: 8 (author)
+MI:0000(NA)  
+
+### Column number: 8 (author)
 Column type:	Pipe-delimited set of strings
 Description:	
 Example:	
@@ -404,11 +406,12 @@ Notes
 
 According to MITAB2.6 format this column should contain a pipe-delimited list of author surnames in which the interaction has been shown.
 
-NoteNote	
+Note	
 This column will usually include only one author name reference. However, some experimental evidences have secondary references which could be included here. This filed also includes references which are not author names as in the following examples:
 
-HPRD Text Mining Confirmation
-Column number: 9 (pmids)
+HPRD Text Mining Confirmation  
+
+### Column number: 9 (pmids)
 Column type:	Pipe-delimited set of strings
 Description:	PubMed Identifiers
 Example:	
@@ -417,13 +420,13 @@ Notes
 
 This is a non-redundant list of PubMed identifiers pointing to literature that supports the interaction. According to MITAB2.6 format, this column should contain a pipe-delimited set of databaseName:identifier pairs such as pubmed:12345. The source database name is always pubmed.
 
-NoteNote	
+Note	
 This column will usually include only one PubMed reference that describes where the experimental evidence is found. In some cases, secondary references are provided by the source database and will be included here.
 
 
 The special value - may appear in place of the identifiers.
 
-Column number: 10 (taxa)
+### Column number: 10 (taxa)
 Column type:	String
 Description:	Taxonomy identifier for canonical interactor A
 Example:	
@@ -436,7 +439,7 @@ http://www.ncbi.nlm.nih.gov/sites/entrez?db=taxonomy
 
 According to the MITAB2.6 format, this column should contain a pipe delimited set of databaseName:identifier pairs such as taxid:12345. The source database name has been listed as taxid since it is always NCBI's taxonomy database. The value in this column will be NA if the interactor is a complex.
 
-Column number: 11 (taxb)
+### Column number: 11 (taxb)
 Column type:	String
 Description:	Taxonomy identifier for canonical interactor B
 Example:	
@@ -445,14 +448,14 @@ Notes
 
 See notes for column 10.
 
-Column number: 12 (interactionType)
+### Column number: 12 (interactionType)
 Column type:	String
 Description:	Interaction Type from controlled vocabulary or short label
 Example:	
 MI:0218(physical interaction)
 Notes
 
-NoteNote	
+Note	
 Only one interaction type will be present in each line of the file.
 
 The interaction type is taken from the PSI-MI controlled vocabulary and represented as...
@@ -463,12 +466,12 @@ database:identifier(interaction type)
 entrySet/entry/interactionList/interaction/interactionType/names/shortLabel
 See http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=MI to lookup controlled vocabulary term identifiers for interaction types.
 
-NoteNote	
+Note	
 If the MI controlled vocabulary identifier was not provided by the source database, but a text description was provided, then an attempt was made to map the text to the correct controlled vocabulary term identifier. See "Mapping_of_terms_to_MI_term_ids_-_iRefIndex_8.0" on this wiki for a list of our mappings. If this was not possible then MI:0000 is listed.
 
 NA may be listed here if the interaction type is not available (meaning that we could not find the interaction type in the record provided by the source database).
 
-Column number: 13 (sourcedb)
+### Column number: 13 (sourcedb)
 Column type:	String
 Description:	Source database for this interaction record
 Example:	
@@ -480,10 +483,10 @@ Taken from the PSI-MI controlled vocabulary and represented as...
 database:identifier(source name)
 See http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=MI to lookup controlled vocabulary term identifiers for database sources.
 
-NoteNote	
+Note	
 Only one source database will be listed in each row.
 
-Column number: 14 (interactionIdentifier)
+### Column number: 14 (interactionIdentifier)
 Column type:	String
 Description:	source interaction-database and accession
 Example:	
@@ -492,7 +495,7 @@ Notes
 
 Each reference is presented as a database name:identifier pair.
 
-NoteNote	
+Note	
 The source database is listed first. Additional information is pipe-delimited and presented here for the convenience of PSICQUIC web-service users (these services presently truncate this file at column 15 as they only support MITAB2.5). See columns 35,45,53.
 
 The source database names that appear in this column are taken from the PSI-MI controlled vocabulary at the following location (where possible):
@@ -501,7 +504,7 @@ http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=MI
 
 If an interaction record identifier is not provided by the source database, this entry will appear as database-name:- with the identifier region replaced with a dash (-).
 
-Column number: 15 (confidence)
+### Column number: 15 (confidence)
 Column type:	Pipe-delimited set of strings
 Description:	Confidence scores
 Example:	
@@ -520,10 +523,10 @@ The np score (number PMIDs) is the total number of unique PMIDs used to support 
 
 - may appear in the score field, indicating the absence of a score value.
 
-NoteNote	
+Note	
 COLUMNS PAST THIS POINT (16 - 31) ARE PART OF THE PSI-MITAB 2.6 FORMAT
 
-Column number: 16 (expansion)
+### Column number: 16 (expansion)
 Column type:	String
 Description:	Model used to convert n-ary data into binary data for purpose of export in MITAB file
 Example:	
@@ -536,7 +539,7 @@ Other databases may use either spoke or matrix or none in this column.
 
 See Understanding the iRefIndex MITAB format for an explanation.
 
-Column number: 17 (biological_role_A)
+### Column number: 17 (biological_role_A)
 Column type:	String
 Description:	Biological role of interactor A
 Example:	
@@ -549,8 +552,9 @@ See http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=MI to browse possible
 
 For complexes and when no role is explicitly specified this column will contain the following:
 
-MI:0000(unspecified)
-Column number: 18 (biological_role_B)
+MI:0000(unspecified)  
+
+### Column number: 18 (biological_role_B)
 Column type:	String
 Description:	Biological role of interactor B
 Example:	
@@ -559,7 +563,7 @@ Notes
 
 See notes for column 17.
 
-Column number: 19 (experimental_role_A)
+### Column number: 19 (experimental_role_A)
 Column type:	String
 Description:	Indicates the experimental role of the interactor (such as bait or prey).
 Example:	
@@ -574,8 +578,9 @@ See http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=MI to see definitions
 
 For complexes and when no role is explicitly specified this column will contain the following:
 
-MI:0000(unspecified)
-Column number: 20 (experimental_role_B)
+MI:0000(unspecified)  
+
+### Column number: 20 (experimental_role_B)
 Column type:	String
 Description:	Indicates the experimental role of the interactor (such as bait or prey).
 Example:	
@@ -588,7 +593,7 @@ This column indicates the experimental role (if any) that was played by interact
 
 See notes above for column 19.
 
-Column number: 21 (interactor_type_A)
+### Column number: 21 (interactor_type_A)
 Column type:	String
 Description:	describes the type of molecule that A is
 Example:	
@@ -598,8 +603,9 @@ Notes
 For iRefIndex, this will always be one of...
 
 MI:0326(protein)
-MI:0315(protein complex)
-Column number: 22 (interactor_type_B)
+MI:0315(protein complex)  
+
+### Column number: 22 (interactor_type_B)
 Column type:	String
 Description:	describes the type of molecule that B is
 Example:	
@@ -608,7 +614,7 @@ Notes
 
 See column 21.
 
-Column number: 23 (xrefs_A)
+### Column number: 23 (xrefs_A)
 Column type:	Pipe-delimited set of strings
 Description:	xrefs for molecule A
 Example:	
@@ -619,8 +625,9 @@ This is not used by iRefIndex. A dash (-) will always appear in this column.
 
 This column may be used by other databases to list cross-references to annotation information for molecule A. For example, Gene Ontology identifiers or OMIM identifiers.
 
-omim:152430(longevity)|go:"GO:0016233"(telomere capping)
-Column number: 24 (xrefs_B)
+omim:152430(longevity)|go:"GO:0016233"(telomere capping)  
+
+### Column number: 24 (xrefs_B)
 Column type:	Pipe-delimited set of strings
 Description:	xrefs for molecule B
 Example:	
@@ -631,7 +638,7 @@ This is not used by iRefIndex. A dash (-) will always appear in this column.
 
 See notes to column 23.
 
-Column number: 25 (xrefs_Interaction)
+### Column number: 25 (xrefs_Interaction)
 Column type:	Pipe-delimited set of strings
 Description:	xrefs for the interaction
 Example:	
@@ -642,8 +649,9 @@ This is not used by iRefIndex. A dash (-) will always appear in this column.
 
 This column may be used by other databases to list cross-references to annotation information for the interaction. For example, Gene Ontology identifiers or OMIM identifiers.
 
-go:"GO:0048786"(presynaptic active zone)
-Column number: 26 (Annotations_A)
+go:"GO:0048786"(presynaptic active zone)  
+
+### Column number: 26 (Annotations_A)
 Column type:	Pipe-delimited set of strings
 Description:	Annotations for molecule A
 Example:	
@@ -657,7 +665,7 @@ This column may be used by other databases to list free-text annotation informat
 This protein has an apparent MW of 25 kDa|This protein binds 7 zinc molecules
 Some databases may use dataset:* or data-processing:* (where * is non-controlled free-text) in this column.
 
-Column number: 27 (Annotations_B)
+### Column number: 27 (Annotations_B)
 Column type:	String
 Description:	Annotations for molecule B
 Example:	
