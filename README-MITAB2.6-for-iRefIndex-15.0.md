@@ -1,19 +1,19 @@
-`Last edited: 2018-03-10`  
-`Applies to iRefIndex release: 15.0`  
-`Release date: January 22nd, 2018`  
-`Download location: http://irefindex.org/download/irefindex/data/archive/release_15.0/psi_mitab/MITAB2.6/`  
-`Authors: Ian Donaldson`  
-`Database: iRefIndex (http://irefindex.org)`  
-`Contact: ian@donaldsonresearch.com`  
+> Last edited: 2018-03-10
+> Applies to iRefIndex release: 15.0
+> Release date: January 22nd, 2018
+> Download location: http://irefindex.org/download/irefindex/data/archive/release_15.0/psi_mitab/MITAB2.6/
+> Authors: Ian Donaldson
+> Database: iRefIndex (http://irefindex.org)
+> Contact: ian@donaldsonresearch.com
 
 ## Contents  
 1 Description  
 2 Directory contents  
 3 Changes from last version  
 4 Known Issues  
-  Interactions involving small molecules are missing  
-  IMEX identifiers  
-  PSI-MITAB2.7  
+* Interactions involving small molecules are missing  
+* IMEX identifiers  
+* PSI-MITAB2.7  
 5 Understanding the iRefIndex MITAB format  
 5.1 What each line represents  
 5.2 Representation of interactions  
