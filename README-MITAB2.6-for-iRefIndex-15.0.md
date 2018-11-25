@@ -294,11 +294,12 @@ Notes
 
 See notes for column 1.
 
-### Column number: 3 (altA)
-Column type:	Pipe-delimited set of strings
-Description:	Alternative identifiers for interactor A
+### Column number: 3 (altA)  
+Column type:	Pipe-delimited set of strings  
+Description:	Alternative identifiers for interactor A  
 Example:	
 uniprotkb:P23367|refseq:NP_418591|entrezgene/locuslink:948691|rogid:hhZYhMtr5JC1lGIKtR1wxHAd3JY83333|irogid:12345
+
 Notes
 
 All database:accession pairs listed in Column 3 point to protein records that describe the exact same sequence from the same taxon.
@@ -309,38 +310,38 @@ http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=MI
 
 Database references listed in this column may include the following:
 
-uniprotkb
+uniprotkb  
 The accessions this protein is known by in UniProt (http://www.uniprot.org/). More information regarding this protein can be retrieved using this accession from UniProt. See the AC line in the flat file. http://au.expasy.org/sprot/userman.html#AC_line.
-refseq
+refseq  
 If a protein accession exists in the RefSeq data base (http://www.ncbi.nlm.nih.gov/RefSeq/) that reference is indicated here. More information about this protein can be obtained from RefSeq using this accession.
-entrezgene/locuslink
+entrezgene/locuslink  
 NCBI gene Identifiers for the gene encoding this protein. See ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2refseq column GeneID given protein's accession.version
-other
+other   
 If none of the three identifier types are available then other databasename:accession pairs will be listed. These database names may not follow the MI controlled vocabulary.
 Example:
 
-emb:CAA44868.1|gb:AAA23715.1|gb:AAB02995.1|emb:CAA56736.1|uniprot:P24991
-rogid
-Column 33 repeated here for convenience.
-irogid
-Column 43 repeated here for convenience.
+emb:CAA44868.1|gb:AAA23715.1|gb:AAB02995.1|emb:CAA56736.1|uniprot:P24991  
+rogid  
+Column 33 repeated here for convenience.  
+irogid  
+Column 43 repeated here for convenience.  
 NoteNote	
 The rogid of a complex or a n-ary interaction is the rigid of that interaction. However, the irogid of the complex is not the irigid. The irogid for the complex is an integer and it is non-overlapping with any protein irogids
 
-### Column number: 4 (altB)
-Column type:	Pipe-delimited set of strings
-Description:	Alternative identifiers for interactor B
-Example:	
-uniprotkb:P06722|refseq:NP_417308|entrezgene/locuslink:947299
+### Column number: 4 (altB)  
+Column type:	Pipe-delimited set of strings  
+Description:	Alternative identifiers for interactor B  
+Example:	uniprotkb:P06722|refseq:NP_417308|entrezgene/locuslink:947299  
+
 Notes
 
 See notes for column 3. (Columns 34 and 44 are related to this column.)
 
-### Column number: 5 (aliasA)
-Column type:	Pipe-delimited set of strings
-Description:	Aliases for interactor A
-Example:	
-uniprotkb:MUTL_ECOLI|entrezgene/locuslink:mutL|crogid:hhZYhMtr5JC1lGIKtR1wxHAd3JY83333|icrogid:12345
+### Column number: 5 (aliasA)  
+Column type:	Pipe-delimited set of strings  
+Description:	Aliases for interactor A  
+Example:       uniprotkb:MUTL_ECOLI|entrezgene/locuslink:mutL|crogid:hhZYhMtr5JC1lGIKtR1wxHAd3JY83333|icrogid:12345  
+
 Notes
 
 Each pipe-delimited entry is a database name:alias pair delimited by a colon. Database names are taken from the PSI-MI controlled vocabulary at the following location:
@@ -349,36 +350,35 @@ http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=MI
 
 Database names and sources listed in this column may include the following:
 
-uniprotkb:entry name
-the entry name given by UniProt. See the description for "Entry name" in the section of http://au.expasy.org/sprot/userman.html#ID_line concerning the "ID (IDentification)" line of the flat file
-entrezgene/locuslink:symbol
-the NCBI gene symbol for the gene encoding this protein. See the section in ftp://ftp.ncbi.nlm.nih.gov/gene/README for gene_info, specifically details for the Symbol column
-crogid
-Column 46 repeated here for convenience.
-icrogid
-Column 49 repeated here for convenience.
-other db:accession pairs
-Other db:accession pairs may be added (after icrogid) that all belong to the same canonical group. These are purely meant to facilitate look-up by PSICQUIC and other services - these sequences are related (but not identical) with interactor A sequence.
-NA
-NA may be listed here if aliases are not available  
+uniprotkb:entry name  
+the entry name given by UniProt. See the description for "Entry name" in the section of http://au.expasy.org/sprot/userman.html#ID_line concerning the "ID (IDentification)" line of the flat file  
+entrezgene/locuslink:symbol  
+the NCBI gene symbol for the gene encoding this protein. See the section in ftp://ftp.ncbi.nlm.nih.gov/gene/README for gene_info, specifically details for the Symbol column  
+crogid  
+Column 46 repeated here for convenience.  
+icrogid   
+Column 49 repeated here for convenience.  
+other db:accession pairs  
+Other db:accession pairs may be added (after icrogid) that all belong to the same canonical group. These are purely meant to facilitate look-up by PSICQUIC and other services - these sequences are related (but not identical) with interactor A sequence.  
+NA  
+NA may be listed here if aliases are not available    
 
-### Column number: 6 (aliasB)
-Column type:	Pipe-delimited set of strings
-Description:	Aliases for interactor B
-Example:	
-uniprotkb:MUTH_ECOLI|entrezgene/locuslink:mutH
+### Column number: 6 (aliasB)  
+Column type:	Pipe-delimited set of strings  
+Description:	Aliases for interactor B  
+Example:	uniprotkb:MUTH_ECOLI|entrezgene/locuslink:mutH  
+
 Notes
 
 See notes for column 5. (Columns 47 and 50 are related to this column.)
 
-### Column number: 7 (Method)
-Column type:	String
-Description:	Interaction detection method
-Example:	
-MI:0039(2h fragment pooling)
-Notes
+### Column number: 7 (Method)  
+Column type:	String  
+Description:	Interaction detection method  
+Example:	MI:0039(2h fragment pooling)  
 
-NoteNote	
+Notes
+	
 Only a single method will appear in this column. Previously, multiple methods appeared. There may be rare exceptions to this if a source record has listed more than one method.
 
 Both the controlled vocabulary term identifier for the method (e.g. MI:0399) and the controlled vocabulary term short label in brackets (e.g. 2h fragment pooling) will appear in this column. See http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=MI to look up controlled vocabulary term identifiers.
@@ -387,63 +387,64 @@ The interaction detection method is from the original record. Path for PSI-MI 2.
 
 entrySet/entry/experimentList/experimentDescription/interactionDetectionMethod/names/shortLabel/
 
-NoteNote	
+Note
+	
 If a controlled vocabulary term identifier was not provided by the source database then an attempt was made to use the supplied short label to find the correct term identifier. You can see ou mappings on this wiki at "Mapping_of_terms_to_MI_term_ids_-_iRefIndex_8.0". If a term identifier could not be found, then MI:0000 will appear before the shortLabels.
 
 NA or -1 may appear in place of a recognised shortLabel.
 
 For example:
 
-MI:0000(-1)
-MI:0000(NA)  
+MI:0000(-1)  
+MI:0000(NA)    
 
-### Column number: 8 (author)
-Column type:	Pipe-delimited set of strings
-Description:	
-Example:	
-hall-1999-1|hall-1999-2|mansour-2001-1|mansour-2001-2|hall-1999
+### Column number: 8 (author)  
+Column type:	Pipe-delimited set of strings  
+Description:	  
+Example:	hall-1999-1|hall-1999-2|mansour-2001-1|mansour-2001-2|hall-1999  
+
 Notes
 
 According to MITAB2.6 format this column should contain a pipe-delimited list of author surnames in which the interaction has been shown.
 
 Note	
-This column will usually include only one author name reference. However, some experimental evidences have secondary references which could be included here. This filed also includes references which are not author names as in the following examples:
+
+This column will usually include only one author name reference. However, some experimental evidences have secondary references which could be included here. This filed also includes references which are not author names as in the following examples:  
 
 HPRD Text Mining Confirmation  
 
-### Column number: 9 (pmids)
-Column type:	Pipe-delimited set of strings
-Description:	PubMed Identifiers
-Example:	
-pubmed:9880500|pubmed:11585365
+### Column number: 9 (pmids)  
+Column type:	Pipe-delimited set of strings  
+Description:	PubMed Identifiers  
+Example:	pubmed:9880500|pubmed:11585365  
+
 Notes
 
-This is a non-redundant list of PubMed identifiers pointing to literature that supports the interaction. According to MITAB2.6 format, this column should contain a pipe-delimited set of databaseName:identifier pairs such as pubmed:12345. The source database name is always pubmed.
+This is a non-redundant list of PubMed identifiers pointing to literature that supports the interaction. According to MITAB2.6 format, this column should contain a pipe-delimited set of databaseName:identifier pairs such as pubmed:12345. The source database name is always pubmed.  
 
 Note	
 This column will usually include only one PubMed reference that describes where the experimental evidence is found. In some cases, secondary references are provided by the source database and will be included here.
 
-
 The special value - may appear in place of the identifiers.
 
-### Column number: 10 (taxa)
-Column type:	String
-Description:	Taxonomy identifier for canonical interactor A
-Example:	
-taxid:83333(Escherichia coli K-12)
+### Column number: 10 (taxa)  
+Column type:	String  
+Description:	Taxonomy identifier for canonical interactor A  
+Example:	taxid:83333(Escherichia coli K-12)  
+
 Notes
 
-The NCBI taxonomy identifier listed here is that of the sequence record for the interactor and may be corrected from what was provided by the source database. See the methods section of the iRefIndex paper for more details. See also the NCBI taxonomy database at the following location:
+The NCBI taxonomy identifier listed here is that of the sequence record for the interactor and may be corrected from what was provided by the source database. See the methods section of the iRefIndex paper for more details. See also the NCBI taxonomy database at the following location:  
 
 http://www.ncbi.nlm.nih.gov/sites/entrez?db=taxonomy
 
-According to the MITAB2.6 format, this column should contain a pipe delimited set of databaseName:identifier pairs such as taxid:12345. The source database name has been listed as taxid since it is always NCBI's taxonomy database. The value in this column will be NA if the interactor is a complex.
+According to the MITAB2.6 format, this column should contain a pipe delimited set of databaseName:identifier pairs such as taxid:12345. The source database name has been listed as taxid since it is always NCBI's taxonomy database. The value in this column will be NA if the interactor is a complex.  
 
-### Column number: 11 (taxb)
-Column type:	String
-Description:	Taxonomy identifier for canonical interactor B
-Example:	
-taxid:83333(Escherichia coli K-12)
+### Column number: 11 (taxb)  
+Column type:	String  
+Description:	Taxonomy identifier for canonical interactor B  
+Example:	taxid:83333(Escherichia coli K-12)  
+
 Notes
 
 See notes for column 10.
@@ -464,38 +465,38 @@ database:identifier(interaction type)
 ...(when available in the interaction record) or Path for PSI-MI 2.5:
 
 entrySet/entry/interactionList/interaction/interactionType/names/shortLabel
-See http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=MI to lookup controlled vocabulary term identifiers for interaction types.
+See http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=MI to lookup controlled vocabulary term identifiers for interaction types.  
 
-Note	
-If the MI controlled vocabulary identifier was not provided by the source database, but a text description was provided, then an attempt was made to map the text to the correct controlled vocabulary term identifier. See "Mapping_of_terms_to_MI_term_ids_-_iRefIndex_8.0" on this wiki for a list of our mappings. If this was not possible then MI:0000 is listed.
+Note	 
+If the MI controlled vocabulary identifier was not provided by the source database, but a text description was provided, then an attempt was made to map the text to the correct controlled vocabulary term identifier. See "Mapping_of_terms_to_MI_term_ids_-_iRefIndex_8.0" on this wiki for a list of our mappings. If this was not possible then MI:0000 is listed.  
 
-NA may be listed here if the interaction type is not available (meaning that we could not find the interaction type in the record provided by the source database).
+NA may be listed here if the interaction type is not available (meaning that we could not find the interaction type in the record provided by the source database).  
 
-### Column number: 13 (sourcedb)
-Column type:	String
-Description:	Source database for this interaction record
-Example:	
-MI:0469(intact)
+### Column number: 13 (sourcedb)  
+Column type:	String  
+Description:	Source database for this interaction record  
+Example:	MI:0469(intact)  
+
 Notes
 
 Taken from the PSI-MI controlled vocabulary and represented as...
 
-database:identifier(source name)
-See http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=MI to lookup controlled vocabulary term identifiers for database sources.
+database:identifier(source name)   
+See http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=MI to lookup controlled vocabulary term identifiers for database sources.  
 
-Note	
+Note	  
 Only one source database will be listed in each row.
 
-### Column number: 14 (interactionIdentifier)
-Column type:	String
-Description:	source interaction-database and accession
-Example:	
-intact:EBI-761694|rigid:3ERiFkUFsm7ZUHIRJTx8ZlHILRA|irigid:1234|edgetype:X
+### Column number: 14 (interactionIdentifier)  
+Column type:	String   
+Description:	source interaction-database and accession  
+Example:	intact:EBI-761694|rigid:3ERiFkUFsm7ZUHIRJTx8ZlHILRA|irigid:1234|edgetype:X  
+
 Notes
 
 Each reference is presented as a database name:identifier pair.
 
-Note	
+Note  	
 The source database is listed first. Additional information is pipe-delimited and presented here for the convenience of PSICQUIC web-service users (these services presently truncate this file at column 15 as they only support MITAB2.5). See columns 35,45,53.
 
 The source database names that appear in this column are taken from the PSI-MI controlled vocabulary at the following location (where possible):
@@ -504,11 +505,11 @@ http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=MI
 
 If an interaction record identifier is not provided by the source database, this entry will appear as database-name:- with the identifier region replaced with a dash (-).
 
-### Column number: 15 (confidence)
-Column type:	Pipe-delimited set of strings
-Description:	Confidence scores
-Example:	
-lpr:1|hpr:12|np:1
+### Column number: 15 (confidence)  
+Column type:	Pipe-delimited set of strings  
+Description:	Confidence scores  
+Example:	lpr:1|hpr:12|np:1  
+
 Notes
 
 Each reference is presented as a scoreName:score pair. Three confidence scores are provided: lpr, hpr and np.
@@ -526,11 +527,11 @@ The np score (number PMIDs) is the total number of unique PMIDs used to support 
 Note	
 COLUMNS PAST THIS POINT (16 - 31) ARE PART OF THE PSI-MITAB 2.6 FORMAT
 
-### Column number: 16 (expansion)
-Column type:	String
-Description:	Model used to convert n-ary data into binary data for purpose of export in MITAB file
-Example:	
-bipartite
+### Column number: 16 (expansion)  
+Column type:	String  
+Description:	Model used to convert n-ary data into binary data for purpose of export in MITAB file  
+Example:	bipartite  
+
 Notes
 
 For iRefIndex, this column will always contain either bipartite or none.
@@ -539,11 +540,11 @@ Other databases may use either spoke or matrix or none in this column.
 
 See Understanding the iRefIndex MITAB format for an explanation.
 
-### Column number: 17 (biological_role_A)
-Column type:	String
-Description:	Biological role of interactor A
-Example:	
-MI:0501(enzyme)
+### Column number: 17 (biological_role_A)  
+Column type:	String  
+Description:	Biological role of interactor A  
+Example:	MI:0501(enzyme)  
+
 Notes
 
 When provided by the source database, this includes single entries such as MI:0501(enzyme), MI:0502(enzyme target), MI:0580(electron acceptor), or MI:0499(unspecified role).
@@ -554,22 +555,21 @@ For complexes and when no role is explicitly specified this column will contain 
 
 MI:0000(unspecified)  
 
-### Column number: 18 (biological_role_B)
-Column type:	String
-Description:	Biological role of interactor B
-Example:	
-MI:0501(enzyme)
+### Column number: 18 (biological_role_B)  
+Column type:	String  
+Description:	Biological role of interactor B  
+Example:	MI:0501(enzyme)   
+
 Notes
 
 See notes for column 17.
 
-### Column number: 19 (experimental_role_A)
-Column type:	String
-Description:	Indicates the experimental role of the interactor (such as bait or prey).
-Example:	
-MI:0496(bait)
-Example:	
-MI:0498(prey)
+### Column number: 19 (experimental_role_A)  
+Column type:	String  
+Description:	Indicates the experimental role of the interactor (such as bait or prey).  
+Example:	MI:0496(bait)  
+Example:	MI:0498(prey)  
+
 Notes
 
 This column indicates the experimental role (if any was provided by the source database) that was played by interactor A.
@@ -580,13 +580,12 @@ For complexes and when no role is explicitly specified this column will contain 
 
 MI:0000(unspecified)  
 
-### Column number: 20 (experimental_role_B)
-Column type:	String
-Description:	Indicates the experimental role of the interactor (such as bait or prey).
-Example:	
-MI:0496(bait)
-Example:	
-MI:0498(prey)
+### Column number: 20 (experimental_role_B)  
+Column type:	String  
+Description:	Indicates the experimental role of the interactor (such as bait or prey).  
+Example:	MI:0496(bait)  
+Example:	MI:0498(prey)  
+
 Notes
 
 This column indicates the experimental role (if any) that was played by interactor B.
@@ -594,10 +593,10 @@ This column indicates the experimental role (if any) that was played by interact
 See notes above for column 19.
 
 ### Column number: 21 (interactor_type_A)  
-Column type:	String
-Description:	describes the type of molecule that A is
-Example:	
-MI:0326(protein)
+Column type:	String  
+Description:	describes the type of molecule that A is  
+Example:	MI:0326(protein)
+
 Notes
 
 For iRefIndex, this will always be one of...
