@@ -593,7 +593,7 @@ This column indicates the experimental role (if any) that was played by interact
 
 See notes above for column 19.
 
-### Column number: 21 (interactor_type_A)
+### Column number: 21 (interactor_type_A)  
 Column type:	String
 Description:	describes the type of molecule that A is
 Example:	
@@ -602,14 +602,14 @@ Notes
 
 For iRefIndex, this will always be one of...
 
-MI:0326(protein)
+MI:0326(protein)  
 MI:0315(protein complex)  
 
-### Column number: 22 (interactor_type_B)
-Column type:	String
-Description:	describes the type of molecule that B is
-Example:	
-MI:0326(protein)
+### Column number: 22 (interactor_type_B)  
+Column type:	String  
+Description:	describes the type of molecule that B is  
+Example:	MI:0326(protein)  
+
 Notes
 
 See column 21.
@@ -617,8 +617,8 @@ See column 21.
 ### Column number: 23 (xrefs_A)
 Column type:	Pipe-delimited set of strings
 Description:	xrefs for molecule A
-Example:	
--
+Example:	-
+
 Notes
 
 This is not used by iRefIndex. A dash (-) will always appear in this column.
@@ -627,22 +627,22 @@ This column may be used by other databases to list cross-references to annotatio
 
 omim:152430(longevity)|go:"GO:0016233"(telomere capping)  
 
-### Column number: 24 (xrefs_B)
+### Column number: 24 (xrefs_B)  
 Column type:	Pipe-delimited set of strings
 Description:	xrefs for molecule B
-Example:	
--
+Example:	-
+
 Notes
 
 This is not used by iRefIndex. A dash (-) will always appear in this column.
 
 See notes to column 23.
 
-### Column number: 25 (xrefs_Interaction)
-Column type:	Pipe-delimited set of strings
-Description:	xrefs for the interaction
-Example:	
--
+### Column number: 25 (xrefs_Interaction)  
+Column type:	Pipe-delimited set of strings  
+Description:	xrefs for the interaction  
+Example:	-  
+
 Notes
 
 This is not used by iRefIndex. A dash (-) will always appear in this column.
@@ -651,11 +651,11 @@ This column may be used by other databases to list cross-references to annotatio
 
 go:"GO:0048786"(presynaptic active zone)  
 
-### Column number: 26 (Annotations_A)
-Column type:	Pipe-delimited set of strings
-Description:	Annotations for molecule A
-Example:	
--
+### Column number: 26 (Annotations_A)  
+Column type:	Pipe-delimited set of strings  
+Description:	Annotations for molecule A  
+Example:	-  
+
 Notes
 
 This is not used by iRefIndex. A dash (-) will always appear in this column.
@@ -665,22 +665,22 @@ This column may be used by other databases to list free-text annotation informat
 This protein has an apparent MW of 25 kDa|This protein binds 7 zinc molecules
 Some databases may use dataset:* or data-processing:* (where * is non-controlled free-text) in this column.
 
-### Column number: 27 (Annotations_B)
-Column type:	String
-Description:	Annotations for molecule B
-Example:	
--
+### Column number: 27 (Annotations_B)  
+Column type:	String  
+Description:	Annotations for molecule B  
+Example:	-  
+
 Notes
 
 This is not used by iRefIndex. A dash (-) will always appear in this column.
 
 See notes to column 26.
 
-Column number: 28 (Annotations_Interaction)
-Column type:	Pipe-delimited set of strings
-Description:	Annotations for interaction
-Example:	
--
+### Column number: 28 (Annotations_Interaction)  
+Column type:	Pipe-delimited set of strings  
+Description:	Annotations for interaction  
+Example:	-  
+
 Notes
 
 This is not used by iRefIndex. A dash (-) will always appear in this column.
@@ -692,62 +692,61 @@ The prefixes used before the : (like "comment") are database specific and not co
 
 Some databases may use dataset:* or data-processing:* (where * is non-controlled free-text) in this column.
 
-Column number: 29 (Host_organism_taxid)
-Column type:	String
+### Column number: 29 (Host_organism_taxid)  
+Column type:	String  
 Description:	The taxonomy identifier of the host organism where the interaction was experimentally demonstrated
-Example:	
-taxid:10090(Mus musculus)
+Example:	taxid:10090(Mus musculus)  
+
 Notes
 
 This may differ from the taxonomy identifier associated with the interactors. Other possible entries are:
 
-taxid:-1(in vitro)
-taxid:-4(in vivo)
-A dash (-) will be used when no information about the host organism is available.
+taxid:-1(in vitro)  
+taxid:-4(in vivo)  
+A dash (-) will be used when no information about the host organism is available.  
 
 taxid:32644(unidentified) will be used when the source specifies the host organism taxonomy identifier as 32644.
 
-Column number: 30 (parameters_Interaction)
+### Column number: 30 (parameters_Interaction)  
 Column type:	String
 Description:	Parameters for the interaction
-Example:	
--
+Example:	-  
+
 Notes
 
 This is not used by iRefIndex. A dash (-) will always appear in this column.
 
 Internal note : use of this column is not well-defined or characterized.
 
-Column number: 31 (Creation_date)
-Column type:	String (yyyy/mm/dd)
-Description:	When was the entry created.
-Example:	
-2010/05/06
+### Column number: 31 (Creation_date)  
+Column type:	String (yyyy/mm/dd)  
+Description:	When was the entry created.  
+Example:	2010/05/06  
+
 Notes
 
-This will be the release date of iRefIndex for all entries in this file.
+This will be the release date of iRefIndex for all entries in this file.  
 
-This date will not match the date for the corresponding record in the source database.
+This date will not match the date for the corresponding record in the source database.  
 
-Column number: 32 (Update_date)
-Column type:	String (yyyy/mm/dd)
-Description:	When was this record last updated?
-Example:	
-2010/05/06
+### Column number: 32 (Update_date)  
+Column type:	String (yyyy/mm/dd)  
+Description:	When was this record last updated?  
+Example:	2010/05/06  
+
 Notes
 
-This will be the release date of iRefIndex for all entries in this file.
+This will be the release date of iRefIndex for all entries in this file.  
 
-This date will not match the date for the corresponding record in the source database.
+This date will not match the date for the corresponding record in the source database.  
 
-Column number: 33 (Checksum_A)
-Column type:	String
-Description:	Hash key for interactor A.
-Example:	
-rogid:hhZYhMtr5JC1lGIKtR1wxHAd3JY83333
+### Column number: 33 (Checksum_A)  
+Column type:	String 
+Description:	Hash key for interactor A. 
+Example:	rogid:hhZYhMtr5JC1lGIKtR1wxHAd3JY83333  
+
 Notes
-
-NoteNote	
+	
 This column contains a universal key for interactor A .
 
 This column may be used to identify other interactors in this file that have the exact same amino acid sequence and taxon id.
@@ -758,7 +757,7 @@ Column 3 lists database names and accessions that all have this same key.
 
 The ROGID for proteins, consists of the base-64 version of the SHA-1 key for the protein sequence concatenated with the taxonomy identifier for the protein. For complex nodes, the ROGID is calculated as the SHA-1 digest of the ROGIDs of all the protein participants (after first ordering them by ASCII-based lexicographical sorting in ascending order and concatenating them) See the iRefIndex paper for details. The SHA-1 key is always 27 characters long. So the ROGID will be composed of 27 characters concatenated with a taxonomy identifier for proteins.
 
-Column number: 34 (Checksum_B)
+### Column number: 34 (Checksum_B)  
 Column type:	String
 Description:	Hash key for interactor B.
 Example:	
@@ -767,11 +766,11 @@ Notes
 
 See notes for column 33.
 
-Column number: 35 (Checksum_Interaction)
-Column type:	String
-Description:	Hash key for this interaction
-Example:	
-rigid:3ERiFkUFsm7ZUHIRJTx8ZlHILRA
+### Column number: 35 (Checksum_Interaction)  
+Column type:	String  
+Description:	Hash key for this interaction  
+Example:	rigid:3ERiFkUFsm7ZUHIRJTx8ZlHILRA  
+
 Notes
 
 This column may be used to identify other rows (interaction records) in this file that describe interactions between the same set of proteins from the same taxon id.
@@ -780,43 +779,44 @@ This universal key listed here is the RIGID (redundant interaction group identif
 
 The RIGID consists of the ROG identifiers for each of the protein participants (see notes above) ordered by ASCII-based lexicographic sorting in ascending order, concatenated and then digested with the SHA-1 algorithm. See the iRefIndex paper for details. This identifier points to a set of redundant protein-protein interactions that involve the same set of proteins with the exact same primary sequences.
 
-Column number: 36 (Negative)
-Column type:	Boolean (true or false)
-Description:	Does the interaction record provide evidence that some interaction does NOT occur.
-Example:	
-false
+### Column number: 36 (Negative)  
+Column type:	Boolean (true or false)  
+Description:	Does the interaction record provide evidence that some interaction does NOT occur.  
+Example:	false  
+
 Notes
 
 This value will be false for all lines in this file since iRefIndex does not include "negative" interactions from any of the source databases.
 
-NoteImportant	
-COLUMNS PAST THIS POINT (37 -) ARE NOT DEFINED BY THE PSI-MITAB2.6 STANDARD. THESE COLUMNS ARE SPECIFIC TO THIS IREFINDEX RELEASE AND MAY CHANGE FROM ONE RELEASE TO ANOTHER
+Important	
 
-Column number: 37 (OriginalReferenceA)
-Column type:	String
-Description:	Database name and reference used in the original interaction record to describe interactor A
-Example:	
-uniprotkb:P23367
+COLUMNS PAST THIS POINT (37 -) ARE NOT DEFINED BY THE PSI-MITAB2.6 STANDARD. THESE COLUMNS ARE SPECIFIC TO THIS IREFINDEX RELEASE AND MAY CHANGE FROM ONE RELEASE TO ANOTHER  
+
+### Column number: 37 (OriginalReferenceA)  
+Column type:	String  
+Description:	Database name and reference used in the original interaction record to describe interactor A  
+Example:	uniprotkb:P23367
+
 Notes
 
 This is the protein reference that was found in the original interaction record to describe interactor A. It is a colon-delimited pair of database name and accession. It may be either the primary or secondary reference for the protein provided by the source database.
 
 For complexes this will be the ROGID of the complex.
 
-Column number: 38 (OriginalReferenceB)
-Column type:	String
+### Column number: 38 (OriginalReferenceB)  
+Column type:	String  
 Description:	Database name and reference used in the original interaction record to describe interactor B
-Example:	
-uniprotkb:P23367
+Example:	uniprotkb:P23367  
+
 Notes
 
 See notes for column 37.
 
-Column number: 39 (FinalReferenceA)
-Column type:	String
-Description:	Database name and reference used by iRefIndex to describe interactor A
-Example:	
-uniprotkb:P23367
+### Column number: 39 (FinalReferenceA)    
+Column type:	String  
+Description:	Database name and reference used by iRefIndex to describe interactor A  
+Example:	uniprotkb:P23367  
+
 Notes
 
 Column 37 (OriginalReferenceA) was used by the iRefIndex consolidation process to arrive at this FinalReferenceA. This database name and accession pair will usually be the same as that listed in column 37, unless the provided reference was malformed, had to be updated or was ambiguous.
@@ -827,20 +827,21 @@ The original reference is malformed. For example: RefSeq:NP 036076 instead of Re
 The original reference is incomplete. For example: PDB:1KQ1| (missing chain information).
 The original reference is deprecated. For example: UniProt:Q9H233 (the value of FinalReferenceA will be the latest available accession in this case).
 The original reference is ambiguous. For example: a gene identifier is provided (the value of FinalReferenceA will be a protein product selected in a systematic way in this case).
-Column number: 40 (FinalReferenceB)
-Column type:	String
-Description:	Database name and reference used by iRefIndex to describe interactor B
-Example:	
-uniprotkb:P23367
+
+### Column number: 40 (FinalReferenceB)  
+Column type:	String  
+Description:	Database name and reference used by iRefIndex to describe interactor B  
+Example:	uniprotkb:P23367  
+
 Notes
 
 See notes for column 39.
 
-Column number: 41 (MappingScoreA)
-Column type:	String
-Description:	String describing operations performed by iRefIndex procedure during mapping from original protein reference (columns 37) to the final protein reference (columns 39).
-Example:	
-PTUO+
+### Column number: 41 (MappingScoreA)  
+Column type:	String  
+Description:	String describing operations performed by iRefIndex procedure during mapping from original protein reference (columns 37) to the final protein reference (columns 39).  
+Example:	PTUO+  
+
 Notes
 
 This column contains a description of mapping operations as a condensed string of letters. See the original iRefIndex paper, PMID 18823568.
@@ -848,36 +849,37 @@ This column contains a description of mapping operations as a condensed string o
 For complexes, this column will contain
 -
 .
-Column number: 42 (MappingScoreB)
-Column type:	String
-Description:	String describing operations performed by iRefIndex procedure during mapping from original protein reference (column 38) to the final protein reference (column 40).
-Example:	
-SU
+
+### Column number: 42 (MappingScoreB)  
+Column type:	String  
+Description:	String describing operations performed by iRefIndex procedure during mapping from original protein reference (column 38) to the final protein reference (column 40).  
+Example:	SU
+
 Notes
 
 See notes for column 41.
 
-Column number: 43 (irogida)
-Column type:	String
-Description:	Integer ROGID for interactor A.
-Example:	
-2345
+### Column number: 43 (irogida)
+Column type:	String  
+Description:	Integer ROGID for interactor A.  
+Example:	2345  
+
 Notes
 
 This is an internal, integer-equivalent of the alphanumeric identifier in column 33 for interactor A. All interactors with the same sequence and taxon origin will have the same irogid.
 
 The identifier listed here can only be used to refer to another interactor in the same release.
 
-Column number: 44 (irogidb)
-Column type:	String
-Description:	Integer ROGID for interactor B.
-Example:	
-456543
+### Column number: 44 (irogidb)  
+Column type:	String  
+Description:	Integer ROGID for interactor B.  
+Example:	456543
+
 Notes
 
 See notes for column 43.
 
-Column number: 45 (irigid)
+### Column number: 45 (irigid)  
 Column type:	String
 Description:	Integer RIGID for this interaction.
 Example:	
@@ -888,11 +890,11 @@ This is an internal, integer-equivalent of the alphanumeric identifier in column
 
 The identifier listed here can only be used to refer to another interaction in the same release.
 
-Column number: 46 (crogida)
-Column type:	String
-Description:	Alphanumeric ROGID for the canonical group to which interactor A belongs.
-Example:	
-hhZYhMtr5JC1lGIKtR1wxHAd3JY83333
+### Column number: 46 (crogida)  
+Column type:	String  
+Description:	Alphanumeric ROGID for the canonical group to which interactor A belongs.  
+Example:	hhZYhMtr5JC1lGIKtR1wxHAd3JY83333  
+
 Notes
 
 This column may be used to identify other interactors in this file that all belong to the same canonical group.
@@ -901,20 +903,20 @@ Members of a canonical group may include splice isoform products from the same o
 
 See Canonicalization for further details.
 
-Column number: 47 (crogidb)
-Column type:	String
-Description:	Alphanumeric ROGID for the canonical group to which interactor B belongs.
-Example:	
-AhmYiMtz8lR12Gixt91txbAd3JY83333
+### Column number: 47 (crogidb)  
+Column type:	String  
+Description:	Alphanumeric ROGID for the canonical group to which interactor B belongs.  
+Example:	AhmYiMtz8lR12Gixt91txbAd3JY83333
+
 Notes
 
 See notes for column 46.
 
-Column number: 48 (crigid)
-Column type:	String
-Description:	Alphanumeric RIGID for the canonical group to which this interaction belongs.
-Example:	
-3ERiFkUFsm7ZUHIRJTx8ZlHILRA
+### Column number: 48 (crigid)  
+Column type:	String  
+Description:	Alphanumeric RIGID for the canonical group to which this interaction belongs.  
+Example:	3ERiFkUFsm7ZUHIRJTx8ZlHILRA
+
 Notes
 
 This is the RIGID for this interaction calculated using the canonical ROGIDs (preceding two columns).
@@ -922,31 +924,31 @@ This is the RIGID for this interaction calculated using the canonical ROGIDs (pr
 This column may be used to identify other interactions in this file that all belong to the same canonical group.
 
 
-Column number: 49 (icrogida)
+### Column number: 49 (icrogida)
 Column type:	String
 Description:	Integer ROGID for the canonical group to which interactor A belongs.
-Example:	
-2345
+Example:	2345
+
 Notes
 
 This is an internal, integer-equivalent of the alphanumeric canonical ROGID in column 46 for interactor A. Interactors with the same icrogid may have different sequences but are related; e.g. different splice isoforms of the same gene.
 
 The identifier listed here can only be used to refer to another interactor in the same release.
 
-Column number: 50 (icrogidb)
+### Column number: 50 (icrogidb)
 Column type:	String
 Description:	Integer ROGID for the canonical group to which interactor B belongs.
-Example:	
-456543
+Example:	456543
+
 Notes
 
 See notes for column 49.
 
-Column number: 51 (icrigid)
+### Column number: 51 (icrigid)  
 Column type:	String
 Description:	Integer RIGID for the canonical group to which this interaction belongs.
-Example:	
-12345
+Example:	12345
+
 Notes
 
 This is an internal, integer-equivalent of the canonical RIGID. See column 48.
@@ -961,43 +963,42 @@ This identifier serves to group together evidence for interactions that involve 
 
 The identifier listed here can only be used to refer to another interaction in the same release.
 
-Column number: 52 (imex_id)
+### Column number: 52 (imex_id)  
 Column type:	String
 Description:	IMEx identifier if available
-Example:	
-imex:IM-12202-3
-Example:	
--
+Example:	imex:IM-12202-3
+Example:	-
+
 Notes
 
 When no information available a dash (-) will be used.
 
-Column number: 53 (edgetype)
-Column type:	Character
-Description:	Does the edge represent a binary interaction (X), member of complex (C) data, or a multimer (Y)?
-Example:	
-X
+### Column number: 53 (edgetype)  
+Column type:	Character  
+Description:	Does the edge represent a binary interaction (X), member of complex (C) data, or a multimer (Y)?  
+Example:	X  
+
 Notes
 
 Edges can be labelled as either X, C or Y:
 
-X
-a binary interaction with two protein participants
-C
-denotes that this edge is a binary expansion of interaction record that had 3 or more interactors (so-called "complex" or "n-ary" data). The expansion type is described in column 16 (expansion). In the case of iRefIndex, the expansion is always "bipartite" meaning that Interactor A of this row represents the complex itself and Interactor B represents a protein that is a member of this group.
+X  is a binary interaction with two protein participants
+C  denotes that this edge is a binary expansion of interaction record that had 3 or more interactors (so-called "complex" or "n-ary" data). The expansion type is described in column 16 (expansion). In the case of iRefIndex, the expansion is always "bipartite" meaning that Interactor A of this row represents the complex itself and Interactor B represents a protein that is a member of this group.
 See Understanding the iRefIndex MITAB format for further explanation.
 
 Y
-for dimers and polymers. In case of dimers and polymers when the number of subunits is not described in the original interaction record, the edge is labelled with a Y. Interactor A will be identical to the Interactor B. The graphical representation of this will appear as a single node connected to itself (loop). The actual number of self-interacting subunits may be 2 (dimer) or more (say 5 for a pentamer). Refer to the original interaction record for more details and see column 54.
-Column number: 54 (numParticipants)
-Column type:	Integer
-Description:	Number of participants in the interaction
-Example:	
-2
+for dimers and polymers. In case of dimers and polymers when the number of subunits is not described in the original interaction record, the edge is labelled with a Y. Interactor A will be identical to the Interactor B. The graphical representation of this will appear as a single node connected to itself (loop). The actual number of self-interacting subunits may be 2 (dimer) or more (say 5 for a pentamer). Refer to the original interaction record for more details and see column 54.  
+
+### Column number: 54 (numParticipants)  
+Column type:	Integer  
+Description:	Number of participants in the interaction  
+Example:	2  
+
 Notes
 
-For edges labelled X (see column 53) this value will be two.
-For edges labelled C, this value will be equivalent to the number of protein interactors in the original n-ary interaction record.
-For interactions labelled Y, this value will either be the number of self-interacting subunits (if present in the original interaction record) or 1 where the exact number of subunits is unknown or unspecified.
-NoteImportant	
+For edges labelled X (see column 53) this value will be two.  
+For edges labelled C, this value will be equivalent to the number of protein interactors in the original n-ary interaction record.  
+For interactions labelled Y, this value will either be the number of self-interacting subunits (if present in the original interaction record) or 1 where the exact number of subunits is unknown or unspecified.  
+
+Important	
 The number of participants can be greater than the number of distinct proteins involved in an interaction because a single protein can participate more than once in an interaction. Such participation is enumerated and counted to produce the value in this column.
