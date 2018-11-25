@@ -286,16 +286,15 @@ In rare cases, a rogid may appear here if a protein interactor has a sequence bu
   
 Interactions that belong to the same canonical group (roughly this means that they map to the same set of Entrez GeneIDs - see above) will not necessarily have the same identifiers in columns 1 and 2. If you want to ensure that interactions that belong to the same canonical group are mapped to the same identifiers, you should use the canonical identifiers for the proteins and their mappings protein database accessions and Entrez GeneIDs in the Mappings file - see above.  
   
-**Column number: 2 (uidB)**
-Column type:	String
-Description:	Unique identifier interactor B.
-Example:	
-uniprotkb:P06722
-Notes
+### Column number: 2 (uidB)  
+Column type:    String  
+Description:	Unique identifier interactor B.  
+Example:        uniprotkb:P06722  
+Notes  
 
 See notes for column 1.
 
-Column number: 3 (altA)
+### Column number: 3 (altA)
 Column type:	Pipe-delimited set of strings
 Description:	Alternative identifiers for interactor A
 Example:	
@@ -328,7 +327,7 @@ Column 43 repeated here for convenience.
 NoteNote	
 The rogid of a complex or a n-ary interaction is the rigid of that interaction. However, the irogid of the complex is not the irigid. The irogid for the complex is an integer and it is non-overlapping with any protein irogids
 
-Column number: 4 (altB)
+### Column number: 4 (altB)
 Column type:	Pipe-delimited set of strings
 Description:	Alternative identifiers for interactor B
 Example:	
