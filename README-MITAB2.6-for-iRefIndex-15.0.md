@@ -11,9 +11,9 @@
 2 Directory contents  
 3 Changes from last version  
 4 Known Issues  
-* Interactions involving small molecules are missing  
-* IMEX identifiers  
-* PSI-MITAB2.7  
+4.1 Interactions involving small molecules are missing  
+4.2 IMEX identifiers  
+4.3 PSI-MITAB2.7  
 5 Understanding the iRefIndex MITAB format  
 5.1 What each line represents  
 5.2 Representation of interactions  
